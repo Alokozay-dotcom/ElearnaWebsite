@@ -93,7 +93,7 @@ const schema = z.object({
   marketingConsent: z.boolean().optional(),
 });
 
-const Register = () => {
+const RegisterForm = () => {
   const [showPassword, setShowPassword] = useState(false);
   const {
     register,
@@ -285,4 +285,4 @@ const Register = () => {
   );
 };
 
-export default Register;
+export default RegisterForm;

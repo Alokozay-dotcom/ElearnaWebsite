@@ -24,8 +24,9 @@ import PersonalizeLearning from "./Components/PersonalizeLearning/PersonalizeLea
 import AnimatedLogoes from "./Components/AnimatedLogoes/AnimatedLogoes";
 import Instrucor from "./Components/Instructor/Instrucor";
 import JimAdams from "./Components/JimAdams/JimAdams";
-import Register from "./Components/register/Register";
+import RegisterForm from "./Components/RegisterForm/RegisterForm";
 import ContactOne from "./Components/ContactOne/ContactOne";
+
 
 // ✅ Global Dark/Light Mode Component
 function ThemeProvider({ children }) {
@@ -114,7 +115,7 @@ function App() {
                 </>
               }
             />
-            <Route path="/register" element={<Register />} />
+            <Route path="/register" element={<RegisterForm />} />
             <Route path="/courseone" element={<HomeOne />} />
             <Route path="/coursetwo" element={<HomeOne />} />
             <Route path="/contactone" element={<ContactOne />} />
